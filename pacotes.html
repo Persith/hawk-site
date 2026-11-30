@@ -184,7 +184,7 @@
             <h2 class="display">Acompanhe e aja direto pelo notch</h2>
           </div>
           <div>
-            <p>É o único card em que dá para agir sem trocar de janela. Conectado pelos hooks locais do Claude Code, ele mostra quando está trabalhando, terminou ou precisa de você.</p>
+            <p>O card mais completo: dá para agir sem trocar de janela. Conectado pelos hooks locais do Claude Code, ele mostra quando está trabalhando, terminou ou precisa de você.</p>
             <ul>
               <li><svg><use href="#i-check"/></svg>Pedido de permissão no notch: aprove ou recuse a ação na hora, ou mande para o terminal</li>
               <li><svg><use href="#i-check"/></svg>Responder perguntas do Claude direto pelo painel (opção única ou múltipla escolha)</li>
@@ -193,34 +193,7 @@
             </ul>
           </div>
         </div>
-        <div class="visual">
-          <div class="ia-mock-wrap" aria-label="Simulação do card do Claude Code no notch do Hawk">
-            <div class="ia-notch">
-              <div class="ia-notch-phases">
-                <span class="on">Ler</span><span class="on cur">Editar</span><span>Executar</span><span>Pronto</span>
-              </div>
-              <div class="ia-notch-top">
-                <span class="ia-brand"><i class="ia-dot claude"></i>Claude Code · projeto-exemplo</span>
-                <span class="ia-timer">00:48</span>
-              </div>
-              <div class="ia-notch-box">
-                <div class="ia-box-head"><span class="ia-chip ask">Permissão</span><code>src/app.js</code></div>
-                <p class="ia-box-body">Editar arquivo <code>app.js</code> para atualizar a rota de pedidos</p>
-                <div class="ia-btns">
-                  <span class="ia-btn allow">Permitir</span>
-                  <span class="ia-btn deny">Recusar</span>
-                  <span class="ia-btn">Terminal</span>
-                </div>
-              </div>
-            </div>
-            <div class="ia-notch compact">
-              <div class="ia-notch-top">
-                <span class="ia-brand"><i class="ia-dot ok"></i>Claude Code terminou · 01:42</span>
-                <span class="ia-btn reply">Ver resposta</span>
-              </div>
-            </div>
-          </div>
-        </div>
+        <div class="visual"><div class="shot-frame"><img src="assets/pacotes/ia-claude.gif" alt="Animação: o card do Claude Code no notch mostra as fases e o tempo, pede permissão com Permitir, Negar e Terminal e avisa quando termina, com Ver resposta" loading="lazy"></div></div>
       </div>
 
       <div class="feature-card stack reveal" id="antigravity">
@@ -238,54 +211,26 @@
             </ul>
           </div>
         </div>
-        <div class="visual">
-          <div class="ia-mock-wrap" aria-label="Simulação do card do Antigravity no notch do Hawk">
-            <div class="ia-notch">
-              <div class="ia-notch-top">
-                <span class="ia-brand"><i class="ia-dot ag"></i>Antigravity · painel-demo</span>
-                <span class="ia-state-pill done">Terminou · 02:14</span>
-              </div>
-              <div class="ia-notch-box">
-                <div class="ia-box-head"><span class="ia-chip">Concluído</span><span>4 tarefas hoje</span></div>
-                <p class="ia-box-body">Ajustes no layout concluídos e verificados.</p>
-                <div class="ia-btns">
-                  <span class="ia-btn reply">Ver resposta</span>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
+        <div class="visual"><div class="shot-frame"><img src="assets/pacotes/ia-antigravity.gif" alt="Animação: o card do Antigravity no notch mostra as fases e o tempo da tarefa e avisa quando termina, com Ver resposta" loading="lazy"></div></div>
       </div>
 
       <div class="feature-card stack reveal" id="chatgpt">
         <div class="stack-text">
           <div>
-            <div class="kicker"><span class="dot"></span>ChatGPT</div>
-            <h2 class="display">Aviso assim que a resposta fica pronta</h2>
+            <div class="kicker"><span class="dot"></span>GPT Codex</div>
+            <h2 class="display">O Codex e o ChatGPT no notch</h2>
           </div>
           <div>
-            <p>Observa a janela do app ChatGPT no Windows e avisa no notch quando a resposta termina de gerar, sem precisar de conta nem senha.</p>
+            <p>Conecta ao Codex da OpenAI (app e linha de comando) pelos hooks locais e também acompanha o app ChatGPT no Windows. Avisa no notch quando está trabalhando, terminou ou precisa de você.</p>
             <ul>
-              <li><svg><use href="#i-check"/></svg>Mostra quando está escrevendo e muda para pronta quando termina</li>
-              <li><svg><use href="#i-check"/></svg>Conta as respostas concluídas no dia direto no card</li>
-              <li><svg><use href="#i-check"/></svg>Um clique no card traz o app do ChatGPT para a frente</li>
+              <li><svg><use href="#i-check"/></svg>Fases do Codex (Ler, Editar, Executar, Pronto) e tempo corrido da tarefa</li>
+              <li><svg><use href="#i-check"/></svg>Pedido de permissão do Codex no notch: Permitir ou Negar na hora</li>
+              <li><svg><use href="#i-check"/></svg>Ver resposta, com campo para mandar a próxima tarefa na mesma sessão</li>
+              <li><svg><use href="#i-check"/></svg>App ChatGPT: avisa quando a resposta fica pronta e conta as do dia</li>
             </ul>
           </div>
         </div>
-        <div class="visual">
-          <div class="ia-mock-wrap" aria-label="Simulação do card do ChatGPT no notch do Hawk">
-            <div class="ia-notch">
-              <div class="ia-notch-top">
-                <span class="ia-brand"><i class="ia-dot gpt"></i>ChatGPT</span>
-                <span class="ia-state-pill done">Resposta pronta</span>
-              </div>
-              <div class="ia-notch-box">
-                <div class="ia-box-head"><span class="ia-chip ok">App Windows</span><span>6 respostas hoje</span></div>
-                <p class="ia-box-body">Clique no card do ChatGPT para trazer a janela à frente.</p>
-              </div>
-            </div>
-          </div>
-        </div>
+        <div class="visual"><div class="shot-frame"><img src="assets/pacotes/ia-gpt.gif" alt="Animação: o card do GPT Codex no notch mostra as fases do Codex, pede permissão com Permitir e Negar e avisa quando termina, com Ver resposta" loading="lazy"></div></div>
       </div>
 
       <div class="feature-card ia-compare-card reveal">
@@ -294,7 +239,7 @@
             <div class="kicker"><span class="dot"></span>Comparação dos 3 cards</div>
             <h2 class="display">O que cada IA faz no Hawk</h2>
           </div>
-          <p>O Claude Code é o único em que você pode aprovar, recusar e responder direto pelo notch.</p>
+          <p>No Claude Code você aprova, recusa e responde direto pelo notch. No GPT Codex, aprova ou nega os pedidos do Codex.</p>
         </div>
         <div class="ia-table-wrap">
           <table class="ia-table">
@@ -303,7 +248,7 @@
                 <th>Recurso no Hawk</th>
                 <th class="hl-col">Claude Code</th>
                 <th>Antigravity</th>
-                <th>ChatGPT</th>
+                <th>GPT Codex</th>
               </tr>
             </thead>
             <tbody>
@@ -311,19 +256,19 @@
                 <td>Como acompanha</td>
                 <td>Hooks locais no PC</td>
                 <td>Histórico local do agente</td>
-                <td>Janela do app no Windows</td>
+                <td>Hooks do Codex e janela do app ChatGPT</td>
               </tr>
               <tr>
                 <td>Avisa trabalhando e quando termina</td>
                 <td>Sim (4 fases + cronômetro)</td>
                 <td>Sim (4 fases + cronômetro)</td>
-                <td>Sim (escrevendo e pronta)</td>
+                <td>Sim (fases no Codex; escrevendo e pronta no ChatGPT)</td>
               </tr>
               <tr>
                 <td>Aprovar ou recusar pedido no notch</td>
                 <td><strong>Sim (Permitir / Recusar)</strong></td>
                 <td>Não</td>
-                <td>Não</td>
+                <td>Sim no Codex (Permitir / Negar)</td>
               </tr>
               <tr>
                 <td>Responder perguntas pelo notch</td>
@@ -335,7 +280,7 @@
                 <td>Ver resposta pelo Hawk</td>
                 <td>Sim (com envio da próxima tarefa)</td>
                 <td>Sim (somente leitura)</td>
-                <td>Traz a janela do app à frente</td>
+                <td>Sim no Codex (com envio da próxima tarefa)</td>
               </tr>
             </tbody>
           </table>
