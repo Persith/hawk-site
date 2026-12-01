@@ -1,0 +1,5 @@
+User-agent: *
+Disallow: /entrar-hawk.html
+Disallow: /resgatar.html
+
+Sitemap: https://assistentehawk.com.br/sitemap.xml
