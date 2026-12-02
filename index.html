@@ -44,7 +44,7 @@
         "downloadUrl": "https://github.com/Persith/hawk-releases/releases/latest/download/Hawk-Setup.exe",
         "image": "https://assistentehawk.com.br/assets/hawk-icone.png",
         "applicationCategory": "UtilitiesApplication",
-        "operatingSystem": "Windows 10, Windows 11",
+        "operatingSystem": "Windows 10, Windows 11, Linux",
         "inLanguage": "pt-BR",
         "publisher": { "@id": "https://assistentehawk.com.br/#org" },
         "offers": { "@type": "Offer", "price": "14.99", "priceCurrency": "BRL", "url": "https://assistentehawk.com.br/#precos" }
@@ -64,7 +64,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Unbounded:wght@700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=20261126">
+  <link rel="stylesheet" href="style.css?v=20261202">
   <link rel="stylesheet" href="olhos/temas.css">
 </head>
 <body>
@@ -103,7 +103,7 @@
       <a href="#precos">Preços</a>
       <a href="#duvidas">Dúvidas</a>
       <button class="btn btn-ghost btn-sm acct" id="acctBtn" type="button"><span class="acct-ava" hidden></span><span class="acct-txt">Entrar</span></button>
-      <a class="btn btn-light btn-sm" href="#baixar">Baixar</a>
+      <a class="btn btn-light btn-sm" href="baixar.html">Baixar</a>
     </nav>
   </div>
 </header>
@@ -116,8 +116,8 @@
         <h1 class="display">O notch que faltava no seu <em>Windows</em></h1>
         <p class="lead">Uma ilha no topo da tela, com dois olhos que seguem o seu mouse. Música, timers, lembretes e, com o Pacote IA, o que o Claude Code está fazendo, sem você sair do que está fazendo.</p>
         <div class="cta" id="baixar">
-          <a class="btn btn-light" href="https://github.com/Persith/hawk-releases/releases/latest/download/Hawk-Setup.exe">
-            <svg><use href="#i-download"/></svg>Baixar para Windows
+          <a class="btn btn-light btn-dl" href="baixar.html">
+            <svg><use href="#i-download"/></svg><span>Baixar<small>Teste grátis 7 dias</small></span>
           </a>
           <a class="btn btn-dark" href="#precos">Ver preços</a>
         </div>
@@ -125,6 +125,7 @@
           <span><svg><use href="#i-check"/></svg>7 dias grátis</span>
           <span><svg><use href="#i-check"/></svg>Sem cartão para testar</span>
           <span><svg><use href="#i-check"/></svg>Windows 10 e 11</span>
+          <span><svg><use href="#i-check"/></svg>Linux</span>
         </div>
       </div>
 
@@ -356,7 +357,7 @@
           <b>Teste grátis por 7 dias</b>
           <span>Tudo liberado, até os pacotes. Entre com sua conta Google, sem cartão.</span>
         </div>
-        <a class="btn btn-ghost" href="https://github.com/Persith/hawk-releases/releases/latest/download/Hawk-Setup.exe"><svg><use href="#i-download"/></svg>Baixar e testar</a>
+        <a class="btn btn-ghost" href="baixar.html"><svg><use href="#i-download"/></svg>Baixar e testar</a>
       </div>
       <h3 class="packs-title reveal">Pacotes de expansão e olhos</h3>
       <div class="packs">
@@ -438,7 +439,7 @@
         </details>
         <details>
           <summary>Quais são os requisitos?</summary>
-          <p>Windows 10 (versão 1809 ou mais nova) ou Windows 11, de 64 bits, e conexão com a internet para entrar na conta.</p>
+          <p>Windows 10 (versão 1809 ou mais nova) ou Windows 11, de 64 bits, ou Linux de 64 bits (Ubuntu 22.04 ou mais novo, Debian 12, Fedora 40, Linux Mint 21 e parecidos), e conexão com a internet para entrar na conta. No Linux, se o notch não ficar sempre por cima das janelas, o próprio Hawk mostra na primeira abertura como ajustar isso no seu sistema.</p>
         </details>
       </div>
     </div>
@@ -452,7 +453,7 @@
         <h2 class="display">Dê olhos ao seu Windows</h2>
         <p>Baixe agora e use tudo de graça por 7 dias.</p>
         <div class="cta">
-          <a class="btn btn-light" href="https://github.com/Persith/hawk-releases/releases/latest/download/Hawk-Setup.exe"><svg><use href="#i-windows"/></svg>Baixar para Windows</a>
+          <a class="btn btn-light btn-dl" href="baixar.html"><svg><use href="#i-download"/></svg><span>Baixar<small>Teste grátis 7 dias</small></span></a>
         </div>
       </div>
     </div>
@@ -468,7 +469,7 @@
       </div>
       <div>
         <h4>Produto</h4>
-        <ul><li><a href="#recursos">Recursos</a></li><li><a href="#olhos">Olhos</a></li><li><a href="#precos">Preços</a></li><li><a href="https://github.com/Persith/hawk-releases/releases/latest/download/Hawk-Setup.exe">Baixar</a></li></ul>
+        <ul><li><a href="#recursos">Recursos</a></li><li><a href="#olhos">Olhos</a></li><li><a href="#precos">Preços</a></li><li><a href="baixar.html">Baixar</a></li></ul>
       </div>
       <div>
         <h4>Ajuda</h4>

@@ -136,6 +136,22 @@ svg { flex-shrink: 0; }
 .hero h1 em { font-style: normal; color: var(--blue-hi); }
 .hero .lead { font-size: 19px; color: var(--ink-2); margin: 26px 0 34px; max-width: 520px; }
 .cta { display: flex; gap: 14px; flex-wrap: wrap; }
+/* "Baixar" with the trial line under it (opens baixar.html) */
+.btn-dl { padding-top: 11px; padding-bottom: 11px; }
+.btn-dl span { display: flex; flex-direction: column; align-items: flex-start; gap: 3px; text-align: left; }
+.btn-dl small { font: 500 13px/1.1 var(--text); color: rgba(11, 15, 46, 0.62); }
+
+/* baixar.html: one card per platform */
+.dl-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; max-width: 920px; }
+.dl-card .os { display: flex; align-items: center; gap: 12px; }
+.dl-card .os svg { width: 30px; height: 30px; color: var(--ink); }
+.dl-card .os h2 { font: 800 26px/1.1 var(--display); letter-spacing: -0.02em; margin: 0; }
+.dl-card .per { margin-top: 10px; }
+.dl-card .dl-btns { display: grid; gap: 10px; margin-top: 24px; }
+.dl-card .dl-btns .btn { width: 100%; margin-top: 0; }
+.dl-card .dl-note { margin-top: 14px; font-size: 14px; color: var(--ink-3); }
+.dl-card .dl-note code { font-size: 13px; color: var(--ink-2); }
+@media (max-width: 720px) { .dl-grid { grid-template-columns: 1fr; } }
 .fine { margin-top: 18px; font-size: 14px; color: var(--ink-3); display: flex; gap: 8px 18px; flex-wrap: wrap; }
 .fine span { display: inline-flex; align-items: center; gap: 6px; }
 .fine svg { width: 16px; height: 16px; color: var(--green); }
